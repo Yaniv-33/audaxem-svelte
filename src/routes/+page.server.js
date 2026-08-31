@@ -69,7 +69,7 @@ async function getLocationId(accessToken, accountName) {
 async function getReviews(accessToken, accountId, locationId) {
 	const res = await fetch(
 		`https://mybusiness.googleapis.com/v4/accounts/${accountId}/locations/${locationId}/reviews`,
-		{ headers: { Authorization: `Bearer ${accessToken}` } }
+		{ headers: { Authorization: `Bearer ${accessToken}`, 'Accept-Language': 'fr, en;q=0.7' } }
 	);
 
 	if (!res.ok) {
@@ -104,21 +104,13 @@ export async function load() {
 
 		console.log(reviewsData.reviews[0].comment.split('(Original)')[1]);
 
+		console.log(reviewsData.reviews);
+
 		const reviews = (reviewsData.reviews ?? [])
 			.map((r) => ({
 				reviewer: r.reviewer?.displayName ?? 'Anonyme',
 				rating: map_ratings(r.starRating),
-				comment:
-					r.comment
-						.split('(Translated by Google)')
-						.filter((el) => {
-							if (el.startsWith('(Translated by Google)')) {
-								return false;
-							} else {
-								return true;
-							}
-						})[0]
-						.trim() ?? '',
+				comment: r.comment,
 				createTime: r.createTime,
 				reply: r.reviewReply?.comment ?? null
 			}))
