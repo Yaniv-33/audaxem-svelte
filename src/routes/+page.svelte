@@ -1,10 +1,10 @@
 <script>
 	import { onMount } from 'svelte';
-	import ContactSection from "$lib/parts/ContactSection.svelte"
-	import About from "$lib/parts/About.svelte"
-	import WhyAudaxem from "$lib/parts/WhyAudaxem.svelte"
-	import Services from "$lib/parts/Services.svelte"
-	import GoogleReviews from "$lib/parts/GoogleReviews.svelte"
+	import ContactSection from '$lib/parts/ContactSection.svelte';
+	import About from '$lib/parts/About.svelte';
+	import WhyAudaxem from '$lib/parts/WhyAudaxem.svelte';
+	import Services from '$lib/parts/Services.svelte';
+	import GoogleReviews from '$lib/parts/GoogleReviews.svelte';
 	import logo from '$lib/assets/logo.svg';
 
 	let { data } = $props();
@@ -188,7 +188,9 @@
 <About />
 <ContactSection />
 
-<GoogleReviews reviews={data} />
+{#if data?.reviews?.length <= 0}
+	<GoogleReviews reviews={data} />
+{/if}
 
 <!-- Floating Whatsapp Action Button -->
 <a
