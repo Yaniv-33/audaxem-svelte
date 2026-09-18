@@ -85,7 +85,6 @@ async function debugAccounts(accessToken) {
 		headers: { Authorization: `Bearer ${accessToken}` }
 	});
 	const data = await res.json();
-	console.log(data);
 	return data;
 }
 
@@ -101,10 +100,6 @@ export async function load() {
 		const locationId = locationName.split('/')[1];
 
 		const reviewsData = await getReviews(accessToken, accountId, locationId);
-
-		console.log(reviewsData.reviews[0].comment.split('(Original)')[1]);
-
-		console.log(reviewsData.reviews);
 
 		const reviews = (reviewsData.reviews ?? [])
 			.map((r) => ({

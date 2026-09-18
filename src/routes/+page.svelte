@@ -188,7 +188,7 @@
 <About />
 <ContactSection />
 
-{#if data?.reviews?.length <= 0}
+{#if data?.reviews != null || data?.reviews.length > 0}
 	<GoogleReviews reviews={data} />
 {/if}
 
