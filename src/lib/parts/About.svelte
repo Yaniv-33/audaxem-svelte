@@ -9,7 +9,7 @@
 			<div class="lg:col-span-5 space-y-8 flex flex-col items-center">
 				<!-- Photo Representation with custom beautiful frame -->
 				<div
-					class="relative w-72 h-80 rounded-2xl overflow-hidden border-4 border-white shadow-xl bg-gradient-to-br from-ax-royal to-ax-deep flex items-center justify-center rounded-full"
+					class="relative w-80 h-80 rounded-2xl overflow-hidden border-4 border-white shadow-xl bg-gradient-to-br from-ax-royal to-ax-deep flex items-center justify-center rounded-full"
 				>
 					<!-- Premium illustration styling representing Yaniv as standard photo placeholder -->
 					<img src={pp} class="w-full h-full object-cover rounded-full" />
