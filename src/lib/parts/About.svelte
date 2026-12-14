@@ -12,7 +12,7 @@
 					class="relative w-72 h-80 rounded-2xl overflow-hidden border-4 border-white shadow-xl bg-gradient-to-br from-ax-royal to-ax-deep flex items-center justify-center"
 				>
 					<!-- Premium illustration styling representing Yaniv as standard photo placeholder -->
-					<img src={pp} class="w-full h-full object-cover" />
+					<img src={pp} class="w-full h-full object-cover rounded-full" />
 				</div>
 
 				<!-- Quote Bubble -->
