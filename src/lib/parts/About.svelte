@@ -74,7 +74,7 @@
 
 				<div class="prose prose-slate text-sm text-ax-textMuted leading-relaxed space-y-4">
 					<p>
-						Expert‑comptable et Commissaire aux Comptes, Yaniv a développé son parcours au sein de
+						Expert-comptable inscrit au Tableau de l’Ordre de la région Nouvelle-Aquitaine, Yaniv a développé son parcours au sein de
 						cabinets nationaux. Il a accompagné des entrepreneurs, des TPE, des PME et des groupes
 						aux profils très variés, dans des environnements exigeants où la rigueur et la précision
 						sont essentielles.
